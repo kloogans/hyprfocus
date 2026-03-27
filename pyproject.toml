@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "hyprfocus"
+name = "hypr-focus"
 version = "0.1.0"
 description = "Head tracking focus switcher for Hyprland"
 license = "MIT"
@@ -13,6 +13,9 @@ dependencies = [
     "opencv-python>=4.8.0",
     "numpy>=1.24.0",
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["hyprfocus"]
 
 [project.scripts]
 hyprfocus = "hyprfocus.cli:main"
