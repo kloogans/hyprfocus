@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hyprfocus"
+version = "0.1.0"
+description = "Head tracking focus switcher for Hyprland"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "mediapipe>=0.10.0",
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0",
+]
+
+[project.scripts]
+hyprfocus = "hyprfocus.cli:main"
